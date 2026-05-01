@@ -1,0 +1,57 @@
+body {
+    background: #f4f6f9;
+}
+
+.tool-card {
+    border: none;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+    transition: 0.25s ease;
+}
+
+.tool-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.11);
+}
+
+.card-title {
+    font-weight: 700;
+}
+
+.progress {
+    height: 24px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.hash-box {
+    direction: ltr;
+    text-align: left;
+    background: #111827;
+    color: #d1fae5;
+    padding: 12px;
+    border-radius: 12px;
+    overflow-x: auto;
+}
+
+.metadata-table {
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+footer {
+    border-top: 1px solid #ddd;
+}
+
+.text-break {
+    word-break: break-word;
+}
